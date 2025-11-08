@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YK Enterprise And Online Services</title>
+
+<!-- Google Font: Cinzel (Classic/Trajan Style) -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&display=swap" rel="stylesheet">
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; font-family:"Poppins", sans-serif; }
+
+body {
+  background: linear-gradient(120deg,#0f2027,#203a43,#2c5364);
+  background-size: 600% 600%;
+  animation: gradientBG 20s ease infinite;
+  min-height:100vh; display:flex; flex-direction:column; color:#fff;
+}
+
+@keyframes gradientBG {
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+header {
+  width:100%; display:flex; justify-content:space-between; align-items:flex-start; padding:20px 40px; position:relative;
+}
+
+.header-left {
+  line-height:1.2;
+  font-family: 'Cinzel', serif;
+  font-weight:700;
+  font-size:2rem;
+  background: linear-gradient(90deg, #FFD700, #FFA500, #FF4500);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: all 0.3s ease;
+}
+
+.header-left:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 8px #FFD700);
+  cursor:pointer;
+}
+
+/* Logout text instead of icon */
+.header-right {
+  display:flex; align-items:center;
+  font: size 0.2em;rem; font-weight:300; color:#fffffe; cursor:pointer;
+  background: rgba(255, 255, 255, 0.849); border-radius:3px; transition:all 0.3s ease;
+}
+.header-right:hover{
+  background: rgba(249, 252, 67, 0.3); transform:scale(1.05);
+  box-shadow:0 0 10px #FFD700,0 0 20px #FFD700;
+}
+
+/* Main buttons */
+.main-buttons {
+  display:flex; flex-wrap:wrap; justify-content:flex-start; gap:12px; margin:10px 40px;
+}
+
+.main-buttons button {
+  padding:8px 12px; border-radius:8px; border:2px solid rgba(255,255,255,0.4);
+  background: rgba(255,255,255,0.2); color:white; font-size:0.9rem; font-weight:500; display:flex; align-items:center; gap:6px; cursor:pointer; transition:all 0.3s ease;
+}
+
+.main-buttons button:hover {
+  background:#00d4ff; transform:scale(1.05); box-shadow:0 4px 15px rgba(0,212,255,0.5);
+}
+
+.main-buttons img { width:20px; height:20px; border-radius:50%; background:white; padding:2px; }
+
+.dropdown { position:relative; display:inline-block; }
+.dropdown-content {
+  display:none; position:absolute; background:rgba(0,0,0,0.85); min-width:160px; border-radius:8px;
+  flex-direction:column; gap:6px; padding:6px 0; z-index:10;
+}
+.dropdown-content a { color:white; padding:6px 12px; text-decoration:none; display:block; transition: all 0.3s ease; }
+.dropdown-content a:hover { background:#00d4ff; }
+.dropdown:hover .dropdown-content { display:flex; flex-direction:column; }
+
+/* WhatsApp scrolling */
+.marquee-container {
+  margin-top:auto;
+  width:100%;
+}
+
+marquee {
+  background:rgba(0,0,0,0.6); padding:10px; border-radius:6px; font-size:1rem;
+}
+
+/* Footer */
+footer {
+  text-align:center; font-size:0.9rem; color:#fff; padding:10px; background:rgba(0,0,0,0.4);
+}
+
+@media(max-width:768px){
+  header { flex-direction:column; align-items:flex-start; }
+  .header-right { margin-top:10px; }
+  .main-buttons { justify-content:flex-start; flex-wrap:wrap; margin:10px 20px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-left">
+    YK Enterprise And <br> Online Services
+  </div>
+
+  <div class="header-right" onclick="alert('Logout clicked!')">
+    Logout
+  </div>
+</header>
+
+<div class="main-buttons">
+  <button onclick="window.open('https://parivahan.gov.in/','_blank')"><img src="https://cdn-icons-png.flaticon.com/512/2910/2910763.png" alt="Pariwahan">Pariwahan</button>
+  <button onclick="window.open('https://samagra.gov.in/Default.aspx','_blank')"><img src="https://cdn-icons-png.flaticon.com/512/2910/2910780.png" alt="Samagra">Samagra</button>
+  <button onclick="window.open('https://agent.rapipay.com/','_blank')"><img src="https://cdn-icons-png.flaticon.com/512/2910/2910758.png" alt="MoneyTransfer">MoneyTsr</button>
+  <button onclick="window.open('https://connect.csc.gov.in/account/authorize?response_type=code&client_id=0f8ca686-5a31-46b8-bb51-d9834ba9fa9d&redirect_uri=https%3A%2F%2Fdigitalseva.csc.gov.in%2Fauth%2Fcallback%2F&state=74963','_blank')"><img src="https://cdn-icons-png.flaticon.com/512/2910/2910797.png" alt="CSC">CSC login</button>
+  <button onclick="window.open('https://digiepdf.in/index.php','_blank')"><img src="https://cdn-icons-png.flaticon.com/512/2910/2910775.png" alt="PanFind">Pan Find</button>
+  <button onclick="window.open('https://checkpost.parivahan.gov.in/checkpost/faces/login.xhtml#','_blank')"><img src="https://cdn-icons-png.flaticon.com/512/2910/2910779.png" alt="BorderText">BorderText</button>
+  <button onclick="window.open('https://eportal.incometax.gov.in/iec/foservices/#/login','_blank')"><img src="https://cdn-icons-png.flaticon.com/512/2910/2910783.png" alt="ITR">ITR File</button>
+  <button onclick="window.open('https://www.policybazaar.com/','_blank')"><img src="https://cdn-icons-png.flaticon.com/512/2910/2910790.png" alt="Insurance">Insurance</button>
+
+  <!-- Education dropdown last -->
+  <div class="dropdown">
+    <button><img src="https://cdn-icons-png.flaticon.com/512/2910/2910745.png" alt="Education">Education ▼</button>
+    <div class="dropdown-content">
+      <a href="https://www.dauniv.ac.in/" target="_blank">DAVV</a>
+      <a href="https://www.rgpv.ac.in/" target="_blank">RGPV</a>
+      <a href="https://www.rgpvdiploma.in/" target="_blank">RGPV Diploma</a>
+    </div>
+  </div>
+
+  <!-- Contact Button -->
+  <button onclick="window.location.href='contact.html'"><img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" alt="Contact">Contact</button>
+</div>
+
+<div class="marquee-container">
+  <marquee>किसी भी तरह के ऑनलाइन वर्क के लिए हमें whatsapp पर संपर्क करे – whatsapp No - 8770118517</marquee>
+</div>
+
+<footer>Designed by Eleven</footer>
+
+</body>
+</html>
